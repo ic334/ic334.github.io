@@ -16,10 +16,10 @@ from playwright.async_api import async_playwright
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 
-# Photo panel: 560x630, cropped from the About portrait around Isaac,
+# Photo panel: 640x630 (left part fades into the background), cropped from the About portrait around Isaac,
 # keeping the waterfall and trees in frame.
-W, H = 560, 630
-CROP_H, CENTER_X, TOP = 700, 360, 150
+W, H = 640, 630
+CROP_H, CENTER_X, TOP = 709, 360, 90
 
 
 def crop_photo():
